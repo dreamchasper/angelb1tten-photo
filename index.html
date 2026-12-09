@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>angelb1tten — websites for your photos</title>
+<meta name="description" content="little websites for your photos that feel like old phones &amp; cameras: gifts, photo archives, signature galleries and camera catalogs.">
+<meta name="theme-color" content="#536a8c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<style>
+body{background:#000}
+.lock{background:radial-gradient(circle at 18% 12%,#ffe3b8 0,rgba(255,227,184,0) 38%),radial-gradient(circle at 85% 30%,#ffd1df 0,rgba(255,209,223,0) 34%),radial-gradient(circle at 60% 85%,#9fd0ff 0,rgba(159,208,255,0) 45%),linear-gradient(160deg,#6e9fcf,#2c4f7a 70%,#1f3554);padding:28px 16px 34px;display:flex;flex-direction:column;align-items:center;color:#fff}
+.lock-in{width:100%;max-width:640px;display:flex;flex-direction:column;gap:14px}
+.clockbox{text-align:center;padding:10px 0 12px;background:linear-gradient(rgba(70,70,70,.62),rgba(0,0,0,.72));border-top:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(0,0,0,.6);border-radius:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.15);text-shadow:0 -1px 0 rgba(0,0,0,.6)}
+.clockbox .js-clock{font-weight:200;font-size:72px;letter-spacing:-1px;line-height:1}
+.clockbox .js-date{margin-top:4px;font-size:15px;font-weight:bold}
+.notifs{border-radius:10px;overflow:hidden;background:linear-gradient(rgba(30,30,30,.78),rgba(10,10,10,.82));border:1px solid rgba(0,0,0,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 2px 8px rgba(0,0,0,.35)}
+.notif{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;color:#fff;text-decoration:none}
+.notif+.notif{border-top:1px solid rgba(255,255,255,.12)}
+.notif:hover{color:#fff;background:rgba(255,255,255,.05)}
+.n-body{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.n-top{display:flex;justify-content:space-between;gap:10px}.n-top b{font-size:15px}.n-top span{font-size:12px;color:#b9bec6;white-space:nowrap}
+.n-text{font-size:14px;line-height:1.35;color:#e9ecf0}
+.dock{width:100%;max-width:640px;margin-top:6px;padding:14px 6px 8px;border-radius:6px;background:linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,.08) 55%,rgba(0,0,0,.25));border-top:1px solid rgba(255,255,255,.5);box-shadow:0 6px 14px rgba(0,0,0,.35);display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.dock a{display:flex;flex-direction:column;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:12px;font-weight:bold;text-shadow:0 1px 2px rgba(0,0,0,.8);text-align:center}
+.dock a:hover .icon{transform:translateY(-2px)}.dock .icon{transition:transform .2s ease}
+.dock small{display:block;font-weight:normal;font-size:11px;opacity:.85}
+.shelf{background-color:#34373c;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.035) 0 1px,rgba(0,0,0,0) 1px 3px),repeating-linear-gradient(-45deg,rgba(0,0,0,.12) 0 1px,rgba(0,0,0,0) 1px 3px);padding:34px 16px 40px;display:flex;flex-direction:column;align-items:center;gap:18px;box-shadow:inset 0 8px 12px -6px rgba(0,0,0,.7)}
+.shelf h2{margin:0;font-size:17px;color:#d6d9de;text-shadow:0 -1px 0 #000}
+.monitor{position:relative;width:100%;max-width:560px;aspect-ratio:526/422}
+#screen-link{position:absolute;left:3.61%;top:4.27%;width:92.78%;height:70.85%;overflow:hidden;background:#111;display:block}
+.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .9s ease}
+.player{width:100%;max-width:560px;border-radius:10px;overflow:hidden;border:1px solid #000;box-shadow:0 2px 6px rgba(0,0,0,.6)}
+.player-top{background:linear-gradient(#f2f2f2,#cfcfcf 50%,#c2c2c2 50%,#b5b5b5);padding:10px 14px 12px;text-align:center;color:#1a1a1a;text-shadow:0 1px 0 rgba(255,255,255,.8);display:flex;flex-direction:column;gap:2px}
+.player-bar{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:11px;font-weight:bold;color:#333}
+.track{flex:1 1 auto;height:8px;border-radius:4px;background:linear-gradient(#6a6a6a,#9a9a9a);box-shadow:inset 0 1px 2px rgba(0,0,0,.6),0 1px 0 #fff;overflow:hidden}
+#ns-progress{display:block;height:8px;border-radius:4px;background:linear-gradient(#8cc0ff,#2f6fd6);transition:width .6s ease}
+.player-btns{background:linear-gradient(#4a4a4a,#222 50%,#111 50%,#000);padding:10px;display:flex;justify-content:center;gap:34px}
+.player-btns button,.player-btns a{width:44px;height:44px;border:none;background:none;cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 -1px 0 #000)}
+.shelf footer{font-size:12px;color:#a9aeb5;text-shadow:0 -1px 0 #000;text-align:center;line-height:1.7}
+.shelf footer a{color:#cfe0ff}
+@media (max-width:420px){.dock small{display:none}}
+</style>
+<script>if (!('onpagereveal' in window)) document.documentElement.classList.add('fade');</script>
+<script src="js/main.js" defer></script>
+</head>
+<body data-page="index">
+<div class="app" style="color:#fff">
+<div class="statusbar">
+<span><svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true" fill="#fff"><rect x="0" y="7" width="3" height="3"></rect><rect x="4.5" y="5.5" width="3" height="4.5"></rect><rect x="9" y="4" width="3" height="6"></rect><rect x="13.5" y="2" width="3" height="8"></rect><rect x="18" y="0" width="3" height="10"></rect></svg>angelb1tten</span>
+<span class="js-time">9:41 AM</span>
+<span>100% <svg width="24" height="11" viewBox="0 0 24 11" aria-hidden="true"><rect x="0.5" y="0.5" width="20" height="10" rx="2" fill="none" stroke="#fff"></rect><rect x="2" y="2" width="17" height="7" rx="1" fill="#fff"></rect><rect x="21.5" y="3.5" width="2" height="4" fill="#fff"></rect></svg></span>
+</div>
+<main class="lock">
+<section class="lock-in" aria-label="Lock screen">
+<div class="clockbox"><div class="js-clock">9:41</div><div class="js-date">wednesday, december 9</div></div>
+<div class="notifs">
+<a class="notif" href="packages.html">
+<span class="icon i-pink" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5l6.4-.5z"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>angelb1tten</b><span>now</span></span><span class="n-text">hi! i turn your photos into little websites that feel like old phones &amp; cameras ˚.⋆ for gifts, memories, collections and camera shops.</span></span>
+</a>
+<a class="notif" href="packages.html#gift">
+<span class="icon i-red" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v9H4z M3 7.5h18V11H3z M12 7.5V20 M12 7.5C10 3 6 3.8 7 7 M12 7.5c2-4.5 6-3.7 5-.5"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>gift sites</b><span>now</span></span><span class="n-text">a present they open from one link: an intro, your letter, then your photos. from Rp100k ♥</span></span>
+</a>
+<a class="notif" href="packages.html">
+<span class="icon i-orange" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8L3 12z M7.5 7.5h.01"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>promo</b><span>5m ago</span></span><span class="n-text">40% off your first order (max Rp100k)! valid until 31 jan 2027</span></span>
+</a>
+<a class="notif" href="packages.html#catalog">
+<span class="icon i-purple" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5L6 4h12l2 5.5 M4 9.5h16V20H4z M9.5 20v-5.5h5V20"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>for camera shops</b><span>1h ago</span></span><span class="n-text">selling or renting digicams? let buyers open each camera and see its sample photos before they order</span></span>
+</a>
+<a class="notif" href="https://ixusarchive.vercel.app" target="_blank" rel="noopener">
+<span class="icon i-blue" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>new theme</b><span>20m ago</span></span><span class="n-text">my canon ixus gallery is live: turn the camera on and browse the photos on its screen 📷</span></span>
+</a>
+<a class="notif" href="https://x.com/angelb1tten" target="_blank" rel="noopener">
+<span class="icon i-black" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4l14 16 M19 4L5 20"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>commissions open</b><span>2h ago</span></span><span class="n-text">dm me on x for a free consultation ✨</span></span>
+</a>
+<a class="notif" href="process.html#faq">
+<span class="icon i-grey" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .9-1 1.7V15 M12 18.5v.01"></path></svg></span>
+<span class="n-body"><span class="n-top"><b>faq</b><span>yesterday</span></span><span class="n-text">who can see my photos? where does my site live? how do payments work? all in the faq</span></span>
+</a>
+</div>
+</section>
+<nav class="dock" aria-label="What i make">
+<a href="packages.html#gift"><span class="icon i-pink" aria-hidden="true" style="width:57px;height:57px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v9H4z M3 7.5h18V11H3z M12 7.5V20 M12 7.5C10 3 6 3.8 7 7 M12 7.5c2-4.5 6-3.7 5-.5"></path></svg></span><span>gift<small>from Rp100k</small></span></a>
+<a href="packages.html#archive"><span class="icon i-blue" aria-hidden="true" style="width:57px;height:57px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h14v12H3z M7 3.5h14v12 M3 16l4-4 3 3 3-3 4 4"></path></svg></span><span>photo archive<small>from Rp150k</small></span></a>
+<a href="packages.html#signature"><span class="icon i-black" aria-hidden="true" style="width:57px;height:57px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path></svg></span><span>signature gallery<small>from Rp300k</small></span></a>
+<a href="packages.html#catalog"><span class="icon i-orange" aria-hidden="true" style="width:57px;height:57px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5L6 4h12l2 5.5 M4 9.5h16V20H4z M9.5 20v-5.5h5V20"></path></svg></span><span>camera catalog<small>from Rp350k</small></span></a>
+</nav>
+</main>
+<section class="shelf" aria-label="Now showing">
+<h2>sites i've made</h2>
+<div class="monitor">
+<a id="screen-link" href="https://ixusarchive.vercel.app" target="_blank" rel="noopener" aria-label="Open my ixus gallery in a new tab">
+<img class="slide" src="assets/ixus-gallery.jpg" alt="Screenshot of my ixus gallery" style="opacity:1">
+<img class="slide" src="assets/iphone4s-gallery.jpg" alt="Screenshot of my iphone 4s gallery" style="opacity:0">
+<img class="slide" src="assets/n8-gallery.jpg" alt="Screenshot of my nokia n8 gallery" style="opacity:0">
+</a>
+<img src="assets/monitor.png" alt="" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
+</div>
+<div class="player">
+<div class="player-top">
+<div style="font-size:15px;font-weight:bold" id="ns-name">my ixus gallery</div>
+<div style="font-size:13px;color:#333"><span id="ns-kind">photo archive · ready-made theme</span> · <a id="ns-host" href="https://ixusarchive.vercel.app" target="_blank" rel="noopener" style="color:#1d4a99">ixusarchive.vercel.app</a></div>
+<div class="player-bar"><span id="ns-no">1</span><span class="track"><span id="ns-progress" style="width:33%"></span></span><span>3</span></div>
+</div>
+<div class="player-btns">
+<button type="button" aria-label="Previous site" data-action="prev"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true" fill="currentColor"><path d="M3 2h3v18H3zM16 11 28 2v18zM6 11l12-9v18z"></path></svg></button>
+<a href="portfolio.html" aria-label="Open portfolio"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true" fill="currentColor"><path d="M3 1v24l20-12z"></path></svg></a>
+<button type="button" aria-label="Next site" data-action="next"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true" fill="currentColor"><path d="M24 2h3v18h-3zM14 11 2 2v18zM24 11 12 2v18z"></path></svg></button>
+</div>
+</div>
+<footer>© 2026 angelb1tten · <a href="https://x.com/angelb1tten" target="_blank" rel="noopener">x.com/angelb1tten</a> · <a href="mailto:angelbitten304@gmail.com">angelbitten304@gmail.com</a></footer>
+</section>
+<nav class="tabbar" aria-label="Main">
+<a href="index.html" aria-current="page"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>home</a>
+<a href="packages.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4 8 4v9l-8 4-8-4z M4 8l8 4 8-4 M12 12v9"></path></svg>packages</a>
+<a href="portfolio.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 16l5-5 4 4 3-3 6 6"></path></svg>portfolio</a>
+<a href="process.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z M9 10h7 M9 14h7 M9 18h4"></path></svg>process</a>
+<a href="contact.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg>contact</a>
+</nav>
+</div>
+<script type="application/json" id="slides-data">[
+  {
+    "name": "my ixus gallery",
+    "kind": "photo archive · ready-made theme",
+    "host": "ixusarchive.vercel.app",
+    "url": "https://ixusarchive.vercel.app"
+  },
+  {
+    "name": "my iphone 4s gallery",
+    "kind": "photo archive · ready-made theme",
+    "host": "iphone4sarchive.vercel.app",
+    "url": "https://iphone4sarchive.vercel.app"
+  },
+  {
+    "name": "my nokia n8 gallery",
+    "kind": "photo archive · ready-made theme",
+    "host": "n8archive.vercel.app",
+    "url": "https://n8archive.vercel.app"
+  }
+]</script>
+</body>
+</html>

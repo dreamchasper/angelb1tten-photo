@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>angelb1tten — packages</title>
+<meta name="description" content="packages and prices: gift sites, photo archives, signature galleries and camera catalogs.">
+<meta name="theme-color" content="#536a8c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<style>
+body{background:#c5ccd4}
+.row > :last-child{max-width:62%}
+.promo{background:#fff;border:1px solid #a9abae;border-radius:10px;box-shadow:0 1px 0 #fff;padding:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.pill{padding:3px 10px;border-radius:14px;border:2px solid #fff;background:radial-gradient(circle at 50% 25%,#ff7b7b,#d9001b 65%);box-shadow:0 1px 3px rgba(0,0,0,.5);color:#fff;font-weight:bold;font-size:17px}
+.redbtn{min-height:40px;padding:0 18px;border-radius:9px;border:1px solid #8e0a12;background:linear-gradient(#f37a7a,#d42a2a 50%,#bd1414 50%,#c41d1d);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 1px rgba(0,0,0,.25);color:#fff!important;font-weight:bold;font-size:15px;text-shadow:0 -1px 0 rgba(0,0,0,.35);text-decoration:none;display:flex;align-items:center}
+.jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;margin-top:6px}
+.jump a{border-top:1px solid #e0e0e0}
+.jump a .icon{margin-right:2px}
+.example{display:block;position:relative;margin-top:12px;border-radius:10px;overflow:hidden;border:1px solid #a9abae;box-shadow:0 1px 0 #fff}
+.example img{display:block;width:100%;aspect-ratio:976/280;object-fit:cover;object-position:top}
+.example span{position:absolute;left:8px;bottom:8px;padding:3px 9px;border-radius:10px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:bold}
+.flow{margin:12px 0 0;padding:0;list-style:none;counter-reset:f}
+.flow li{counter-increment:f;display:flex;gap:10px;align-items:baseline;min-height:34px;padding:6px 12px;box-sizing:border-box;font-size:14px;line-height:1.4}
+.flow li+li{border-top:1px solid #e0e0e0}
+.flow li::before{content:counter(f);flex-shrink:0;width:20px;height:20px;border-radius:50%;background:linear-gradient(#8cc0ff,#2f6fd6);color:#fff;font-size:12px;font-weight:bold;display:flex;align-items:center;justify-content:center;transform:translateY(3px)}
+.addons .row>:first-child{display:flex;flex-direction:column;gap:2px}
+.addons .row small{font-weight:normal;font-size:12px;color:#8e8e93}
+.addons .row>:last-child{white-space:nowrap}
+@media (max-width:520px){.addons .row>:last-child{white-space:normal}}
+</style>
+<script>if (!('onpagereveal' in window)) document.documentElement.classList.add('fade');</script>
+<script src="js/main.js" defer></script>
+</head>
+<body data-page="packages">
+<div class="app pinstripe">
+<div class="statusbar">
+<span><svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true" fill="#fff"><rect x="0" y="7" width="3" height="3"></rect><rect x="4.5" y="5.5" width="3" height="4.5"></rect><rect x="9" y="4" width="3" height="6"></rect><rect x="13.5" y="2" width="3" height="8"></rect><rect x="18" y="0" width="3" height="10"></rect></svg>angelb1tten</span>
+<span class="js-time">9:41 AM</span>
+<span>100% <svg width="24" height="11" viewBox="0 0 24 11" aria-hidden="true"><rect x="0.5" y="0.5" width="20" height="10" rx="2" fill="none" stroke="#fff"></rect><rect x="2" y="2" width="17" height="7" rx="1" fill="#fff"></rect><rect x="21.5" y="3.5" width="2" height="4" fill="#fff"></rect></svg></span>
+</div>
+<header class="navbar">
+<a class="back" href="index.html"><span><span>home</span></span></a>
+<h1>packages</h1>
+</header>
+<main class="page" style="max-width:1000px">
+<div class="promo">
+<span class="pill">40% off</span>
+<span style="flex:1 1 240px;font-size:15px;line-height:1.4"><b>your first order, any package!</b> up to Rp100k off, for orders until 31 jan 2027. just mention it when you dm or email me!</span>
+<a class="redbtn" href="contact.html">claim it</a>
+</div>
+<h2 class="h-sec">this is for…</h2>
+<div class="seg" role="group" aria-label="Who are you?">
+<button type="button" aria-pressed="false" data-action="pick">a gift</button>
+<button type="button" aria-pressed="false" data-action="pick">my memories</button>
+<button type="button" aria-pressed="false" data-action="pick">my collection</button>
+<button type="button" aria-pressed="false" data-action="pick">my shop</button>
+</div>
+<p class="lead" style="margin-top:10px;text-align:center"><span id="who-text">pick one and i'll point you to the right package ✨</span> <b id="who-fit-wrap" hidden>best fit: <a id="who-fit" href="#gift">gift</a></b></p>
+<div class="group jump" style="margin-top:14px">
+<a class="row" href="#gift"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-pink" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v9H4z M3 7.5h18V11H3z M12 7.5V20 M12 7.5C10 3 6 3.8 7 7 M12 7.5c2-4.5 6-3.7 5-.5"></path></svg></span>gift</span><span style="display:flex;align-items:center;gap:8px">from Rp100k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+<a class="row" href="#archive"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-blue" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h14v12H3z M7 3.5h14v12 M3 16l4-4 3 3 3-3 4 4"></path></svg></span>photo archive</span><span style="display:flex;align-items:center;gap:8px">from Rp150k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+<a class="row" href="#signature"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-black" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path></svg></span>signature gallery</span><span style="display:flex;align-items:center;gap:8px">from Rp300k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+<a class="row" href="#catalog"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-orange" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5L6 4h12l2 5.5 M4 9.5h16V20H4z M9.5 20v-5.5h5V20"></path></svg></span>camera catalog</span><span style="display:flex;align-items:center;gap:8px">from Rp350k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+</div>
+<section class="pkg" id="gift" data-name="gift" aria-label="gift">
+<h2 class="h-big"><span class="icon i-pink" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v9H4z M3 7.5h18V11H3z M12 7.5V20 M12 7.5C10 3 6 3.8 7 7 M12 7.5c2-4.5 6-3.7 5-.5"></path></svg></span>gift<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
+<p class="lead">a one-link present: they open a little interactive intro, read your letter, then scroll through your photos together. no feed, no algorithm, just for them ♥</p>
+<div class="tiers">
+<div class="group tier">
+<div class="tier-head"><h3>gift mini</h3><span class="price">Rp100k</span></div>
+<div class="row"><span>theme</span><span>pick 1 ready-made theme</span></div>
+<div class="row"><span>opening</span><span>simple tap to open</span></div>
+<div class="row"><span>letter</span><span>1 letter</span></div>
+<div class="row"><span>photo gallery</span><span>up to 15 photos, 1 album</span></div>
+<div class="row no"><span>background music</span><span style="color:#b5b5b5">—</span></div>
+<div class="row no"><span>printable qr card</span><span style="color:#b5b5b5">—</span></div>
+<div class="row no"><span>locked until the day</span><span style="color:#b5b5b5">—</span></div>
+<div class="row"><span>revisions</span><span>1 round</span></div>
+<div class="row"><span>ready in</span><span>3–4 days</span></div>
+<a class="ask" href="contact.html?package=gift%20mini">ask about gift mini<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+<div class="group tier">
+<div class="tier-head"><h3>gift special</h3><span class="price">Rp180k</span></div>
+<div class="row"><span>theme</span><span>ready-made theme, your colours &amp; words</span></div>
+<div class="row"><span>opening</span><span>interactive (slide to unlock, power on) + their name</span></div>
+<div class="row"><span>letter</span><span>1 letter + cover photo</span></div>
+<div class="row"><span>photo gallery</span><span>up to 40 photos, 3 albums</span></div>
+<div class="row"><span>background music</span><span>1 song</span></div>
+<div class="row"><span>printable qr card</span><span>yes</span></div>
+<div class="row no"><span>locked until the day</span><span style="color:#b5b5b5">—</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>5–7 days</span></div>
+<a class="ask" href="contact.html?package=gift%20special">ask about gift special<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+<div class="group tier">
+<div class="tier-head"><h3>gift deluxe</h3><span class="price">Rp280k</span></div>
+<div class="row"><span>theme</span><span>custom theme: a phone or camera that means something to you two</span></div>
+<div class="row"><span>opening</span><span>custom interactive intro</span></div>
+<div class="row"><span>letter</span><span>letter + an &quot;our story&quot; page of moments by date</span></div>
+<div class="row"><span>photo gallery</span><span>up to 80 photos, any number of albums</span></div>
+<div class="row"><span>background music</span><span>1 song</span></div>
+<div class="row"><span>printable qr card</span><span>yes</span></div>
+<div class="row"><span>locked until the day</span><span>yes, opens on the date you pick</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>7–10 days</span></div>
+<a class="ask" href="contact.html?package=gift%20deluxe">ask about gift deluxe<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+</div>
+<p class="foot"><b>gifts have deadlines!</b> please order at least 7 days (mini), 10 days (special) or 14 days (deluxe) before the big day. later than that is a rush job (+25%), if my schedule allows. the "locked until the day" screen only hides the site until then; it isn't real security.</p>
+</section>
+<section class="pkg" id="archive" data-name="archive" aria-label="photo archive">
+<h2 class="h-big"><span class="icon i-blue" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h14v12H3z M7 3.5h14v12 M3 16l4-4 3 3 3-3 4 4"></path></svg></span>photo archive<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
+<p class="lead">your photo dump, trip, graduation, concert or a whole year of digicam shots in one link, inside a theme that&#x27;s already made. the quickest and most affordable way in.</p>
+<div class="tiers">
+<div class="group tier">
+<div class="tier-head"><h3>archive</h3><span class="price">Rp150k</span></div>
+<div class="row"><span>theme</span><span>pick 1 ready-made theme as it is (only the title &amp; names change)</span></div>
+<div class="row"><span>photos</span><span>up to 80 photos</span></div>
+<div class="row"><span>albums</span><span>up to 6 albums</span></div>
+<div class="row"><span>captions</span><span>album titles, plus dates &amp; captions if you send them</span></div>
+<div class="row"><span>gallery</span><span>swipe, full screen, slideshow</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>5–7 days</span></div>
+<a class="ask" href="contact.html?package=archive">ask about archive<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+<div class="group">
+<div class="tier-head"><h3>themes you can pick</h3></div>
+<a class="row" href="https://iphone4sarchive.vercel.app" target="_blank" rel="noopener"><span>iphone 4s</span><span style="display:flex;align-items:center;gap:8px">see it live<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+<a class="row" href="https://n8archive.vercel.app" target="_blank" rel="noopener"><span>nokia n8</span><span style="display:flex;align-items:center;gap:8px">see it live<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+<a class="row" href="https://ixusarchive.vercel.app" target="_blank" rel="noopener"><span>canon ixus (digicam)</span><span style="display:flex;align-items:center;gap:8px">see it live<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+</div>
+</div>
+<p class="foot">want your own colours, wallpaper or a different device? that's <a href="#signature">signature</a>.</p>
+</section>
+<section class="pkg" id="signature" data-name="signature" aria-label="signature gallery">
+<h2 class="h-big"><span class="icon i-black" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path></svg></span>signature gallery<span class="badge red">my specialty ✨</span><span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
+<p class="lead">a brand-new theme built from your own camera or phone: photos from your digicam, shown on a screen that looks like that exact digicam.</p>
+<a class="example" href="https://n8archive.vercel.app" target="_blank" rel="noopener"><img src="assets/n8-gallery.jpg" alt="Example: like this: my nokia n8 gallery" loading="lazy"><span>like this: my nokia n8 gallery ↗</span></a>
+<div class="tiers">
+<div class="group tier">
+<div class="tier-head"><h3>signature</h3><span class="price">Rp300k</span></div>
+<div class="row"><span>theme</span><span>custom from your device (your photo of it becomes the frame)</span></div>
+<div class="row"><span>interactions</span><span>2–3 device moves (power on, swipe, buttons)</span></div>
+<div class="row"><span>photos</span><span>up to 80 photos</span></div>
+<div class="row"><span>albums</span><span>up to 6 albums</span></div>
+<div class="row"><span>phone layout</span><span>yes, adjusted (e.g. device turned upright)</span></div>
+<div class="row"><span>extra pages</span><span>1 (about or contact)</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>10–14 days</span></div>
+<a class="ask" href="contact.html?package=signature">ask about signature<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+<div class="group tier">
+<div class="tier-head"><h3>signature plus</h3><span class="price">Rp450k</span></div>
+<div class="row"><span>theme</span><span>custom, with fuller menus &amp; buttons</span></div>
+<div class="row"><span>interactions</span><span>4–6 moves (menus, slideshow, full screen, screen effects)</span></div>
+<div class="row"><span>photos</span><span>up to 200 photos</span></div>
+<div class="row"><span>albums</span><span>any number</span></div>
+<div class="row"><span>phone layout</span><span>yes, adjusted</span></div>
+<div class="row"><span>extra pages</span><span>up to 3</span></div>
+<div class="row"><span>revisions</span><span>3 rounds</span></div>
+<div class="row"><span>ready in</span><span>14–21 days</span></div>
+<a class="ask" href="contact.html?package=signature%20plus">ask about signature plus<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+</div>
+<p class="foot">i'll need a clear photo of your device from the front, in even light. it decides how the final site looks!</p>
+</section>
+<section class="pkg" id="catalog" data-name="catalog" aria-label="camera catalog">
+<h2 class="h-big"><span class="icon i-orange" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5L6 4h12l2 5.5 M4 9.5h16V20H4z M9.5 20v-5.5h5V20"></path></svg></span>camera catalog<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
+<p class="lead">for digicam shops &amp; rentals: buyers tap a camera, it turns on, and its screen shows sample photos taken with that exact camera.</p>
+<ol class="group flow" aria-label="how buyers use it">
+<li>all your cameras in a grid, with name, price and status</li>
+<li>a buyer taps one and the camera &quot;turns on&quot;</li>
+<li>its screen shows sample photos from that camera</li>
+<li>below: short specs, price or rental rate, and status (ready, sold, rented)</li>
+<li>the order button opens your whatsapp, dm or marketplace store</li>
+</ol>
+<div class="tiers">
+<div class="group tier">
+<div class="tier-head"><h3>catalog starter</h3><span class="price">Rp350k</span></div>
+<div class="row"><span>cameras</span><span>up to 10</span></div>
+<div class="row"><span>sample photos each</span><span>up to 6</span></div>
+<div class="row"><span>camera screen</span><span>neat catalog layout, plain gallery</span></div>
+<div class="row no"><span>filters</span><span style="color:#b5b5b5">—</span></div>
+<div class="row"><span>order button</span><span>whatsapp</span></div>
+<div class="row no"><span>extra pages</span><span style="color:#b5b5b5">—</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>7–10 days</span></div>
+<a class="ask" href="contact.html?package=catalog%20starter">ask about catalog starter<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+<div class="group tier">
+<div class="tier-head"><h3>catalog shop</h3><span class="price">Rp600k</span></div>
+<div class="row"><span>cameras</span><span>up to 25</span></div>
+<div class="row"><span>sample photos each</span><span>up to 12</span></div>
+<div class="row"><span>camera screen</span><span>camera turns on + gallery inside its screen</span></div>
+<div class="row"><span>filters</span><span>brand &amp; price</span></div>
+<div class="row"><span>order button</span><span>whatsapp + marketplace</span></div>
+<div class="row"><span>extra pages</span><span>1 (how to rent or faq)</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>10–14 days</span></div>
+<a class="ask" href="contact.html?package=catalog%20shop">ask about catalog shop<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+<div class="group tier">
+<div class="tier-head"><h3>catalog shop plus</h3><span class="price">Rp900k</span></div>
+<div class="row"><span>cameras</span><span>up to 50</span></div>
+<div class="row"><span>sample photos each</span><span>up to 20</span></div>
+<div class="row"><span>camera screen</span><span>like shop, plus your colours &amp; logo throughout</span></div>
+<div class="row"><span>filters</span><span>brand, price, buy/rent, status</span></div>
+<div class="row"><span>order button</span><span>whatsapp + marketplace + a pre-filled message with the camera&#x27;s name</span></div>
+<div class="row"><span>extra pages</span><span>up to 3 (how to rent, rental terms, about)</span></div>
+<div class="row"><span>revisions</span><span>3 rounds</span></div>
+<div class="row"><span>ready in</span><span>14–21 days</span></div>
+<a class="ask" href="contact.html?package=catalog%20shop%20plus">ask about catalog shop plus<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+</div>
+<p class="foot">static site: no cart, payments or booking calendar. stock and status are updated by hand, by you or by me with <b>monthly updates (Rp75k/month)</b>.</p>
+</section>
+<h2 class="h-big" id="addons">add-ons</h2>
+<div class="group addons">
+<div class="row"><span>20 more photos<small>gift, archive, signature</small></span><span>Rp15k</span></div>
+<div class="row"><span>1 more album<small>gift mini, archive</small></span><span>Rp10k</span></div>
+<div class="row"><span>1 more camera, with its sample photos<small>catalog</small></span><span>Rp15k</span></div>
+<div class="row"><span>1 more page<small>all</small></span><span>Rp30k – 50k</span></div>
+<div class="row"><span>background music<small>gift mini, archive, signature</small></span><span>Rp20k</span></div>
+<div class="row"><span>printable qr card (png/pdf)<small>gift mini, archive, signature</small></span><span>Rp10k</span></div>
+<div class="row"><span>connect your own domain (domain cost is yours)<small>all</small></span><span>Rp25k</span></div>
+<div class="row"><span>custom y2k graphics: buttons, 88×31 badges, stickers<small>all</small></span><span>Rp15k – 40k</span></div>
+<div class="row"><span>extra revision round<small>all</small></span><span>Rp25k</span></div>
+<div class="row"><span>rush job: under half the usual time, if my schedule allows<small>all</small></span><span>+25%</span></div>
+<div class="row"><span>monthly updates: new photos, cameras or status<small>all</small></span><span>Rp50k/mo · catalog Rp75k/mo</span></div>
+<div class="row"><span>keep it out of my portfolio<small>all</small></span><span>free</span></div>
+</div>
+<h2 class="h-sec">good to know</h2>
+<div class="group">
+<div class="row check" style="align-items:flex-start;padding:10px 12px"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="#385487" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5l3.2 3L12 3.5"></path></svg><span><b>photo limits</b> are how many photos i pick through, compress and arrange for you, not a limit of the site itself.</span></div>
+<div class="row check" style="align-items:flex-start;padding:10px 12px"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="#385487" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5l3.2 3L12 3.5"></path></svg><span><b>students get 10% off</b> any package except camera catalogs. just tell me your school or campus!</span></div>
+<div class="row check" style="align-items:flex-start;padding:10px 12px"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="#385487" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5l3.2 3L12 3.5"></path></svg><span><b>discounts don't stack:</b> you get whichever one saves you the most.</span></div>
+<div class="row check" style="align-items:flex-start;padding:10px 12px"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="#385487" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5l3.2 3L12 3.5"></path></svg><span><b>static sites only:</b> no logins, no checkout. everything opens from one link, on phones and laptops.</span></div>
+<div class="row check" style="align-items:flex-start;padding:10px 12px"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" fill="none" stroke="#385487" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7.5l3.2 3L12 3.5"></path></svg><span><b>after launch:</b> 2 weeks of free minor changes (typos, swapping text or photos, small tweaks).</span></div>
+</div>
+<p class="lead" style="margin-top:14px;text-align:center">still unsure? <a href="contact.html" style="font-weight:bold">ask me for free ›</a></p>
+</main>
+<nav class="tabbar" aria-label="Main">
+<a href="index.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>home</a>
+<a href="packages.html" aria-current="page"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8l8-4 8 4v9l-8 4-8-4z M4 8l8 4 8-4 M12 12v9"></path></svg>packages</a>
+<a href="portfolio.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 16l5-5 4 4 3-3 6 6"></path></svg>portfolio</a>
+<a href="process.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z M9 10h7 M9 14h7 M9 18h4"></path></svg>process</a>
+<a href="contact.html" aria-current="false"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg>contact</a>
+</nav>
+</div>
+<script type="application/json" id="who-data">[
+  {
+    "label": "a gift",
+    "fit": "gift",
+    "name": "gift",
+    "text": "a birthday, anniversary or graduation present they can open from one link."
+  },
+  {
+    "label": "my memories",
+    "fit": "archive",
+    "name": "photo archive",
+    "text": "a trip, a concert, a year of digicam photos: everything in one place."
+  },
+  {
+    "label": "my collection",
+    "fit": "signature",
+    "name": "signature gallery",
+    "text": "your camera or phone turned into its own gallery, made from scratch."
+  },
+  {
+    "label": "my shop",
+    "fit": "catalog",
+    "name": "camera catalog",
+    "text": "let buyers open each camera and see what it shoots before they order."
+  }
+]</script>
+</body>
+</html>
