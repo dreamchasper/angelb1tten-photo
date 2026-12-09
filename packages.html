@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>angelb1tten — packages</title>
-<meta name="description" content="packages and prices: gift sites, photo archives, signature galleries and camera catalogs.">
+<meta name="description" content="packages and prices: gift sites, photo archives, signature galleries, camera catalogs and custom sites.">
 <meta name="theme-color" content="#536a8c">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
 <link rel="stylesheet" href="css/style.css">
@@ -27,6 +27,7 @@ body{background:#c5ccd4}
 .addons .row>:first-child{display:flex;flex-direction:column;gap:2px}
 .addons .row small{font-weight:normal;font-size:12px;color:#8e8e93}
 .addons .row>:last-child{white-space:nowrap}
+#custom .tiers,#custom .example{max-width:560px}
 @media (max-width:520px){.addons .row>:last-child{white-space:normal}}
 </style>
 <script>if (!('onpagereveal' in window)) document.documentElement.classList.add('fade');</script>
@@ -55,6 +56,7 @@ body{background:#c5ccd4}
 <button type="button" aria-pressed="false" data-action="pick">my memories</button>
 <button type="button" aria-pressed="false" data-action="pick">my collection</button>
 <button type="button" aria-pressed="false" data-action="pick">my shop</button>
+<button type="button" aria-pressed="false" data-action="pick">something else</button>
 </div>
 <p class="lead" style="margin-top:10px;text-align:center"><span id="who-text">pick one and i'll point you to the right package ✨</span> <b id="who-fit-wrap" hidden>best fit: <a id="who-fit" href="#gift">gift</a></b></p>
 <div class="group jump" style="margin-top:14px">
@@ -62,6 +64,7 @@ body{background:#c5ccd4}
 <a class="row" href="#archive"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-blue" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h14v12H3z M7 3.5h14v12 M3 16l4-4 3 3 3-3 4 4"></path></svg></span>photo archive</span><span style="display:flex;align-items:center;gap:8px">from Rp150k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
 <a class="row" href="#signature"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-black" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z M12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path></svg></span>signature gallery</span><span style="display:flex;align-items:center;gap:8px">from Rp300k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
 <a class="row" href="#catalog"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-orange" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5L6 4h12l2 5.5 M4 9.5h16V20H4z M9.5 20v-5.5h5V20"></path></svg></span>camera catalog</span><span style="display:flex;align-items:center;gap:8px">from Rp350k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
+<a class="row" href="#custom"><span style="display:flex;align-items:center;gap:10px"><span class="icon i-green" aria-hidden="true" style="width:29px;height:29px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5l6.4-.5z"></path></svg></span>custom</span><span style="display:flex;align-items:center;gap:8px">from Rp150k<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></span></a>
 </div>
 <section class="pkg" id="gift" data-name="gift" aria-label="gift">
 <h2 class="h-big"><span class="icon i-pink" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v9H4z M3 7.5h18V11H3z M12 7.5V20 M12 7.5C10 3 6 3.8 7 7 M12 7.5c2-4.5 6-3.7 5-.5"></path></svg></span>gift<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
@@ -215,6 +218,23 @@ body{background:#c5ccd4}
 </div>
 <p class="foot">static site: no cart, payments or booking calendar. stock and status are updated by hand, by you or by me with <b>monthly updates (Rp75k/month)</b>.</p>
 </section>
+<section class="pkg" id="custom" data-name="custom" aria-label="custom">
+<h2 class="h-big"><span class="icon i-green" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5l6.4-.5z"></path></svg></span>custom<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
+<p class="lead">anything else you have in mind: a portfolio, a fan site, a neocities diary, a little shop page, an online exhibition… tell me the idea and we&#x27;ll shape it together.</p>
+<a class="example" href="https://angelb1tten.neocities.org" target="_blank" rel="noopener"><img src="assets/angelb1tten-neocities.jpg" alt="Example: like this: my neocities, angelb1tten.org" loading="lazy"><span>like this: my neocities, angelb1tten.org ↗</span></a>
+<div class="tiers">
+<div class="group tier">
+<div class="tier-head"><h3>custom</h3><span class="price">from Rp150k</span></div>
+<div class="row"><span>what</span><span>anything you have in mind</span></div>
+<div class="row"><span>design</span><span>made from scratch, for phone &amp; laptop</span></div>
+<div class="row"><span>pages &amp; features</span><span>whatever we agree on</span></div>
+<div class="row"><span>revisions</span><span>2 rounds</span></div>
+<div class="row"><span>ready in</span><span>agreed after the consultation</span></div>
+<a class="ask" href="contact.html?package=custom">ask about custom<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
+</div>
+<p class="foot">the price depends on the pages, features and how custom the design is. after a free consultation you get a fixed quote, and nothing starts until you say yes.</p>
+</section>
 <h2 class="h-big" id="addons">add-ons</h2>
 <div class="group addons">
 <div class="row"><span>20 more photos<small>gift, archive, signature</small></span><span>Rp15k</span></div>
@@ -272,6 +292,12 @@ body{background:#c5ccd4}
     "fit": "catalog",
     "name": "camera catalog",
     "text": "let buyers open each camera and see what it shoots before they order."
+  },
+  {
+    "label": "something else",
+    "fit": "custom",
+    "name": "custom",
+    "text": "a portfolio, a fan site, a diary or something totally new: let's figure it out together."
   }
 ]</script>
 </body>
