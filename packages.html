@@ -27,6 +27,20 @@ body{background:#c5ccd4}
 .addons .row>:first-child{display:flex;flex-direction:column;gap:2px}
 .addons .row small{font-weight:normal;font-size:12px;color:#8e8e93}
 .addons .row>:last-child{white-space:nowrap}
+.styles{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;align-items:stretch}
+.style-col.soon{grid-column:1/-1}.style-col.soon .soon-theme{min-height:70px}
+.style-col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.style-head{display:flex;align-items:baseline;gap:8px;margin:0 4px;font-size:16px;font-weight:bold;color:#3d4b63;text-shadow:0 1px 0 #fff;text-transform:lowercase}
+.style-head small{font-weight:normal;font-size:12px;color:#6b7488}
+.theme-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;flex:1}
+.theme{display:flex;flex-direction:column;background:#fff;border:1px solid #a9abae;border-radius:10px;overflow:hidden;box-shadow:0 1px 0 #fff;text-decoration:none;color:#000;transition:transform .2s ease}
+a.theme:hover{transform:translateY(-3px)}
+.theme img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:1px solid #d5d8dd}
+.theme-name{padding:8px 10px 0;font-size:15px;font-weight:bold;color:#385487}
+.theme-desc{padding:2px 10px 10px;font-size:12.5px;line-height:1.35;color:#5d677b}
+.soon-theme{align-items:center;justify-content:center;min-height:150px;border:2px dashed #a3abb8;background:rgba(255,255,255,.45);box-shadow:none;text-align:center;font-size:14px;font-weight:bold;color:#6b7488}
+.theme-note{font-size:12px;font-weight:normal;color:#6b7488;margin-left:6px}
+@media (max-width:760px){.styles{grid-template-columns:1fr}.style-col.wide{grid-column:1/-1}.style-col.wide .theme-cards{grid-template-columns:1fr 1fr}.theme-desc{font-size:11.5px}}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;align-items:stretch}
 .duo .tiers{margin-top:0;grid-template-columns:1fr}
 .duo .example{margin-top:0;min-height:260px}
@@ -114,7 +128,24 @@ body{background:#c5ccd4}
 <a class="ask" href="contact.html?package=gift%20deluxe">ask about gift deluxe<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
 </div>
 </div>
-<p class="foot"><b>gifts have deadlines!</b> please order at least 7 days (mini), 10 days (special) or 14 days (deluxe) before the big day. later than that is a rush job (+25%), if my schedule allows. the "locked until the day" screen only hides the site until then; it isn't real security.</p>
+<h3 class="h-sec">see the themes <span class="theme-note">tap one to open the demo ↗</span></h3>
+<div class="styles">
+<div class="style-col wide"><div class="style-head">cute<small>2 themes</small></div>
+<div class="theme-cards">
+<a class="theme" href="https://dreamchasper.github.io/gift-felt/" target="_blank" rel="noopener"><img src="assets/theme-felt.jpg" alt="Preview of the felt theme" loading="lazy"><span class="theme-name">felt ↗</span><span class="theme-desc">a stitched felt envelope, a letter, a pinned photo board</span></a>
+<a class="theme" href="https://dreamchasper.github.io/gift-sticker/" target="_blank" rel="noopener"><img src="assets/theme-sticker.jpg" alt="Preview of the sticker sheet theme" loading="lazy"><span class="theme-name">sticker sheet ↗</span><span class="theme-desc">peel the sticker, a lined letter, photo stickers</span></a>
+</div></div>
+<div class="style-col wide"><div class="style-head">cyber<small>2 themes</small></div>
+<div class="theme-cards">
+<a class="theme" href="https://dreamchasper.github.io/gift-cyber-1/" target="_blank" rel="noopener"><img src="assets/theme-cyber.jpg" alt="Preview of the y2k portal theme" loading="lazy"><span class="theme-name">y2k portal ↗</span><span class="theme-desc">a loading splash, a letterboard, photo albums, a guestbook from friends</span></a>
+<a class="theme" href="https://dreamchasper.github.io/gift-aero/" target="_blank" rel="noopener"><img src="assets/theme-aero.jpg" alt="Preview of the aero desktop theme" loading="lazy"><span class="theme-name">aero desktop ↗</span><span class="theme-desc">log in to a 2007 desktop: glass windows, gadgets, a gift.exe</span></a>
+</div></div>
+<div class="style-col soon"><div class="style-head">elegant<small>soon</small></div>
+<div class="theme-cards">
+<div class="theme soon-theme"><span>elegant themes<br>coming soon ✨</span></div>
+</div></div>
+</div>
+<p class="foot">mini and special use a ready-made theme (see them above); deluxe gets its own. <b>gifts have deadlines!</b> please order at least 7 days (mini), 10 days (special) or 14 days (deluxe) before the big day. later than that is a rush job (+25%), if my schedule allows. the "locked until the day" screen only hides the site until then; it isn't real security.</p>
 </section>
 <section class="pkg" id="archive" data-name="archive" aria-label="photo archive">
 <h2 class="h-big"><span class="icon i-blue" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h14v12H3z M7 3.5h14v12 M3 16l4-4 3 3 3-3 4 4"></path></svg></span>photo archive<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
