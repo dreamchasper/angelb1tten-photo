@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 <style>
 body{background:#c5ccd4}
-.row > :last-child{max-width:62%}
+.row:not(.check) > :last-child{max-width:62%}
 .promo{background:#fff;border:1px solid #a9abae;border-radius:10px;box-shadow:0 1px 0 #fff;padding:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
 .pill{padding:3px 10px;border-radius:14px;border:2px solid #fff;background:radial-gradient(circle at 50% 25%,#ff7b7b,#d9001b 65%);box-shadow:0 1px 3px rgba(0,0,0,.5);color:#fff;font-weight:bold;font-size:17px}
 .redbtn{min-height:40px;padding:0 18px;border-radius:9px;border:1px solid #8e0a12;background:linear-gradient(#f37a7a,#d42a2a 50%,#bd1414 50%,#c41d1d);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 1px rgba(0,0,0,.25);color:#fff!important;font-weight:bold;font-size:15px;text-shadow:0 -1px 0 rgba(0,0,0,.35);text-decoration:none;display:flex;align-items:center}
@@ -27,7 +27,11 @@ body{background:#c5ccd4}
 .addons .row>:first-child{display:flex;flex-direction:column;gap:2px}
 .addons .row small{font-weight:normal;font-size:12px;color:#8e8e93}
 .addons .row>:last-child{white-space:nowrap}
-#custom .tiers,#custom .example{max-width:560px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;align-items:stretch}
+.duo .tiers{margin-top:0;grid-template-columns:1fr}
+.duo .example{margin-top:0;min-height:260px}
+.duo .example img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:top left}
+@media (max-width:760px){.duo{grid-template-columns:1fr}.duo .example{min-height:0}.duo .example img{position:static;aspect-ratio:976/420;height:auto}}
 @media (max-width:520px){.addons .row>:last-child{white-space:normal}}
 </style>
 <script>if (!('onpagereveal' in window)) document.documentElement.classList.add('fade');</script>
@@ -221,6 +225,7 @@ body{background:#c5ccd4}
 <section class="pkg" id="custom" data-name="custom" aria-label="custom">
 <h2 class="h-big"><span class="icon i-green" aria-hidden="true" style="width:34px;height:34px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 6 6.4.5-4.9 4.2 1.5 6.3L12 16.7 6.4 20l1.5-6.3L3 9.5l6.4-.5z"></path></svg></span>custom<span data-if="p.forYou" hidden><span class="badge">best fit for you</span></span></h2>
 <p class="lead">anything else you have in mind: a portfolio, a fan site, a neocities diary, a little shop page, an online exhibition… tell me the idea and we&#x27;ll shape it together.</p>
+<div class="duo">
 <a class="example" href="https://angelb1tten.neocities.org" target="_blank" rel="noopener"><img src="assets/angelb1tten-neocities.jpg" alt="Example: like this: my neocities, angelb1tten.org" loading="lazy"><span>like this: my neocities, angelb1tten.org ↗</span></a>
 <div class="tiers">
 <div class="group tier">
@@ -231,6 +236,7 @@ body{background:#c5ccd4}
 <div class="row"><span>revisions</span><span>2 rounds</span></div>
 <div class="row"><span>ready in</span><span>agreed after the consultation</span></div>
 <a class="ask" href="contact.html?package=custom">ask about custom<svg class="chev" width="10" height="15" viewBox="0 0 10 15" aria-hidden="true" fill="none" stroke="#7f7f7f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l5.5 5.5L2 13"></path></svg></a>
+</div>
 </div>
 </div>
 <p class="foot">the price depends on the pages, features and how custom the design is. after a free consultation you get a fixed quote, and nothing starts until you say yes.</p>

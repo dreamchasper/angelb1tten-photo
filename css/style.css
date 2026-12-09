@@ -81,7 +81,7 @@ a.row { text-decoration: none; color: #000; }
 
 /* ---------- Segmented control ---------- */
 .seg { display: flex; flex-wrap: wrap; border: 1px solid #50607a; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 0 rgba(255,255,255,0.7); }
-.seg button { flex: 1 1 25%; min-width: 110px; min-height: 40px; padding: 0 4px; border: none; border-left: 1px solid #50607a; background: linear-gradient(#ffffff, #f0f2f5 50%, #e3e7ec 50%, #e8ebef); color: #3d4b63; text-shadow: 0 1px 0 #fff; font: bold 14px 'Helvetica Neue', Helvetica, Arial, sans-serif; cursor: pointer; }
+.seg button { flex: 1 1 0; min-width: 100px; min-height: 40px; padding: 0 4px; border: none; border-left: 1px solid #50607a; background: linear-gradient(#ffffff, #f0f2f5 50%, #e3e7ec 50%, #e8ebef); color: #3d4b63; text-shadow: 0 1px 0 #fff; font: bold 14px 'Helvetica Neue', Helvetica, Arial, sans-serif; cursor: pointer; }
 .seg button:first-child { border-left: none; }
 
 /* ---------- Glossy app icons ---------- */
